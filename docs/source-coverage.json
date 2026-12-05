@@ -1,0 +1,310 @@
+{
+  "reviewed": "2026-12-06",
+  "categories": [
+    {
+      "input": "novels",
+      "categoryEntries": 24,
+      "included": [
+        "The_Anatomy_Lesson_of_Dr._Nicolaes_Tulp",
+        "At_a_Confessional_(Movie_Novelization)",
+        "The_Book",
+        "Crazy_Heartbreakers",
+        "Diamond_is_Unbreakable_(Movie_Novelization)",
+        "El_Aleph",
+        "Golden_Heart,_Golden_Ring",
+        "I_Testamenti_Cremisi",
+        "Iggy_the_Stray_Dog",
+        "JoJo's_Bizarre_Adventure_(Novel)",
+        "JORGE_JOESTAR",
+        "Lonesome_Tim",
+        "OVER_HEAVEN",
+        "Purple_Haze_Feedback",
+        "Rohan_au_Louvre_(Movie_Novelization)",
+        "Synchronicity_in_Morioh",
+        "TSKR_Short_Stories_Volume_1",
+        "TSKR_Short_Stories_Volume_2",
+        "TSKR_Short_Stories_Volume_3",
+        "TSKR_Short_Stories_Volume_4"
+      ]
+    },
+    {
+      "input": "short-stories",
+      "categoryEntries": 37,
+      "included": [
+        "Ago_e_Filo,_il_Mio_Orgoglio",
+        "Blackstar.",
+        "Bloodsoaked_Bookmark",
+        "Box_of_Happiness",
+        "The_Case_of_the_Fan_Happeita_Kaburagi",
+        "Censored_Equation",
+        "Cioccolata_Adotta_un_Cane",
+        "Cuore_di_Genitore,_Ignaro_il_Figlio",
+        "The_Doll_Without_a_Past",
+        "The_Five-Bedroom_House_With...",
+        "Gleanings_of_Paradise",
+        "The_Golden_Melody",
+        "Heaven's_Door_(Story)",
+        "I_Testamenti_Cremisi",
+        "Il_Gatto_Randagio_Se_Ne_Va_con_il_Vento_di_Primavera",
+        "Il_Testimone_della_Parte_Gangster",
+        "Kushagara",
+        "Okamisama",
+        "Original_Author_Rohan_Kishibe",
+        "Pair_Repair",
+        "Prima_che_il_Gelato_si_Sciolga",
+        "Risotto_Nero_Osserva",
+        "Symmetry_Room",
+        "TSKR_Short_Stories_Volume_1",
+        "TSKR_Short_Stories_Volume_2",
+        "TSKR_Short_Stories_Volume_3",
+        "TSKR_Short_Stories_Volume_4",
+        "The_Unseen_Ritual",
+        "Yuyanagidai"
+      ]
+    },
+    {
+      "input": "books",
+      "categoryEntries": 28,
+      "included": [
+        "A_Young_Person's_Guide_To_JoJo_For_Beginner's_Class_Persons",
+        "A_Young_Person's_Guide_To_JoJo_For_Middle_Class_Persons",
+        "A_Young_Person's_Guide_To_JoJo_For_Upper_Class_Persons",
+        "Alex_Rider",
+        "Diamond_is_Unbreakable_Visual_Book",
+        "Diesel",
+        "Executioner_Sanson",
+        "Globe-Trotter_Travel_Guidebook",
+        "Hirohiko_Araki's_Bizarre_Horror_Movie_Analysis",
+        "Hirohiko_Araki's_Manga_Techniques",
+        "Hirohiko_Araki's_New_Manga_Techniques",
+        "Hirohiko_Araki's_Super-Favorites!_Rules_of_Movies",
+        "JoJo's_Bizarre_Adventure_Dictionary",
+        "JOJO's_Bizarre_Quizzes_500",
+        "JOJO's_Bizarre_Quizzes_555",
+        "JoJo's_Bizarre_Words",
+        "JoJonium_×_Shibuya_Station",
+        "Kishibe_Rohan_Jump",
+        "Learn_a_Lot_of_English_with_JoJo's_Bizarre_Adventure!",
+        "Learn_English_with_JoJo's_Bizarre_Adventure!",
+        "Learn_More_English_with_JoJo's_Bizarre_Adventure!!",
+        "LisAni!",
+        "Rohan_au_Louvre_Visual_Book",
+        "Rurubu_Moriohcho",
+        "Stand_Up_Guide",
+        "Sulle_tracce_dei_gangster",
+        "Super_Famicom_Secrets_Complete_Book",
+        "VS_JOJO_Maniacs"
+      ]
+    },
+    {
+      "input": "artbooks",
+      "categoryEntries": 13,
+      "included": [
+        "25_Years_with_JoJo",
+        "Anime_Key_Animation_Collection_AAA",
+        "Anime_Key_Animation_Collection_AAA_2",
+        "Hirohiko_Araki_JoJo_Exhibition_2017_Pamphlet",
+        "Hirohiko_Araki_JoJo_Exhibition:_Ripples_of_Adventure_Catalog",
+        "HIROHIKO_ARAKI_WORKS",
+        "JoJo_6251",
+        "JOJO_A-GO!GO!",
+        "JOJOmenon",
+        "JOJOnicle",
+        "JOJOVELLER",
+        "JOJOVELLER_mini",
+        "Volume_100.5"
+      ]
+    },
+    {
+      "input": "guidebooks",
+      "categoryEntries": 11,
+      "included": [
+        "A_Young_Person's_Guide_To_JoJo_For_Beginner's_Class_Persons",
+        "A_Young_Person's_Guide_To_JoJo_For_Middle_Class_Persons",
+        "A_Young_Person's_Guide_To_JoJo_For_Upper_Class_Persons",
+        "Globe-Trotter_Travel_Guidebook",
+        "JoJo's_Bizarre_Adventure_Dictionary",
+        "JOJO's_Bizarre_Quizzes_500",
+        "JOJO's_Bizarre_Quizzes_555",
+        "Rurubu_Moriohcho",
+        "Stand_Up_Guide",
+        "Sulle_tracce_dei_gangster",
+        "Super_Famicom_Secrets_Complete_Book"
+      ]
+    },
+    {
+      "input": "spin-offs-correct",
+      "categoryEntries": 54,
+      "included": [
+        "Ago_e_Filo,_il_Mio_Orgoglio",
+        "The_Anatomy_Lesson_of_Dr._Nicolaes_Tulp",
+        "At_a_Confessional_(Movie_Novelization)",
+        "The_Book",
+        "A_Boy_Called_Pink_Dark",
+        "Cioccolata_Adotta_un_Cane",
+        "Cool_Shock_B.T._(Reboot)",
+        "Cool_Shock_Old_B.T.",
+        "Cool_Shock_Old_B.T._(Volume)",
+        "Crazy_Diamond's_Demonic_Heartbreak",
+        "Crazy_Heartbreakers",
+        "Cuore_di_Genitore,_Ignaro_il_Figlio",
+        "Deadman's_Questions",
+        "Echoes_ACT50",
+        "El_Aleph",
+        "Enya_the_Hag's_Fangirl_Diary",
+        "Fujiko's_Bizarre_Worldly_Wisdom",
+        "Golden_Heart,_Golden_Ring",
+        "Heaven's_Door_(Story)",
+        "I_Testamenti_Cremisi",
+        "Iggy_the_Stray_Dog",
+        "Il_Gatto_Randagio_Se_Ne_Va_con_il_Vento_di_Primavera",
+        "Il_Testimone_della_Parte_Gangster",
+        "JoJo's_Bizarre_Adventure_(Novel)",
+        "Jolyne,_Fly_High_with_GUCCI",
+        "JORGE_JOESTAR",
+        "Lonesome_Tim",
+        "Oingo_Boingo_Brothers_Adventure",
+        "OVER_HEAVEN",
+        "Pink_Dark_Boy:_Kyle_and_the_First_One",
+        "Prima_che_il_Gelato_si_Sciolga",
+        "Purple_Haze_Feedback",
+        "Risotto_Nero_Osserva",
+        "Rohan_au_Louvre_(Movie_Novelization)",
+        "Synchronicity_in_Morioh",
+        "Thus_Spoke_Kishibe_Rohan",
+        "Toshikazu_Hazamada's_Questionable_Adventure",
+        "TSKR_Short_Stories_Volume_1",
+        "TSKR_Short_Stories_Volume_2",
+        "TSKR_Short_Stories_Volume_3",
+        "TSKR_Short_Stories_Volume_4"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "title": "I Testamenti Cremisi/fr",
+      "source": "https://jojowiki.com/I_Testamenti_Cremisi/fr",
+      "reason": "Translation page; same work"
+    },
+    {
+      "title": "Jump Novel",
+      "source": "https://jojowiki.com/Jump_Novel",
+      "reason": "Series or publication index; individual works are listed"
+    },
+    {
+      "title": "Thus Spoke Kishibe Rohan: Short Story Collection",
+      "source": "https://jojowiki.com/Thus_Spoke_Kishibe_Rohan:_Short_Story_Collection",
+      "reason": "Series or publication index; individual works are listed"
+    },
+    {
+      "title": "VS JOJO",
+      "source": "https://jojowiki.com/VS_JOJO",
+      "reason": "Series or publication index; individual works are listed"
+    },
+    {
+      "title": "Ago e Filo, il Mio Orgoglio/fr",
+      "source": "https://jojowiki.com/Ago_e_Filo,_il_Mio_Orgoglio/fr",
+      "reason": "Translation page; same work"
+    },
+    {
+      "title": "Cioccolata Adotta un Cane/fr",
+      "source": "https://jojowiki.com/Cioccolata_Adotta_un_Cane/fr",
+      "reason": "Translation page; same work"
+    },
+    {
+      "title": "Cuore di Genitore, Ignaro il Figlio/fr",
+      "source": "https://jojowiki.com/Cuore_di_Genitore,_Ignaro_il_Figlio/fr",
+      "reason": "Translation page; same work"
+    },
+    {
+      "title": "I Testamenti Cremisi/fr",
+      "source": "https://jojowiki.com/I_Testamenti_Cremisi/fr",
+      "reason": "Translation page; same work"
+    },
+    {
+      "title": "Il Gatto Randagio Se Ne Va con il Vento di Primavera/fr",
+      "source": "https://jojowiki.com/Il_Gatto_Randagio_Se_Ne_Va_con_il_Vento_di_Primavera/fr",
+      "reason": "Translation page; same work"
+    },
+    {
+      "title": "Prima che il Gelato si Sciolga/fr",
+      "source": "https://jojowiki.com/Prima_che_il_Gelato_si_Sciolga/fr",
+      "reason": "Translation page; same work"
+    },
+    {
+      "title": "Risotto Nero Osserva/fr",
+      "source": "https://jojowiki.com/Risotto_Nero_Osserva/fr",
+      "reason": "Translation page; same work"
+    },
+    {
+      "title": "Thus Spoke Kishibe Rohan: Short Story Collection",
+      "source": "https://jojowiki.com/Thus_Spoke_Kishibe_Rohan:_Short_Story_Collection",
+      "reason": "Series or publication index; individual works are listed"
+    },
+    {
+      "title": "Ago e Filo, il Mio Orgoglio/fr",
+      "source": "https://jojowiki.com/Ago_e_Filo,_il_Mio_Orgoglio/fr",
+      "reason": "Translation page; same work"
+    },
+    {
+      "title": "At a Confessional (Film)",
+      "source": "https://jojowiki.com/At_a_Confessional_(Film)",
+      "reason": "Screen or audio adaptation; not literature"
+    },
+    {
+      "title": "Cioccolata Adotta un Cane/fr",
+      "source": "https://jojowiki.com/Cioccolata_Adotta_un_Cane/fr",
+      "reason": "Translation page; same work"
+    },
+    {
+      "title": "Cuore di Genitore, Ignaro il Figlio/fr",
+      "source": "https://jojowiki.com/Cuore_di_Genitore,_Ignaro_il_Figlio/fr",
+      "reason": "Translation page; same work"
+    },
+    {
+      "title": "Diamond is Unbreakable (CD)",
+      "source": "https://jojowiki.com/Diamond_is_Unbreakable_(CD)",
+      "reason": "Screen or audio adaptation; not literature"
+    },
+    {
+      "title": "I Testamenti Cremisi/fr",
+      "source": "https://jojowiki.com/I_Testamenti_Cremisi/fr",
+      "reason": "Translation page; same work"
+    },
+    {
+      "title": "Il Gatto Randagio Se Ne Va con il Vento di Primavera/fr",
+      "source": "https://jojowiki.com/Il_Gatto_Randagio_Se_Ne_Va_con_il_Vento_di_Primavera/fr",
+      "reason": "Translation page; same work"
+    },
+    {
+      "title": "Prima che il Gelato si Sciolga/fr",
+      "source": "https://jojowiki.com/Prima_che_il_Gelato_si_Sciolga/fr",
+      "reason": "Translation page; same work"
+    },
+    {
+      "title": "Risotto Nero Osserva/fr",
+      "source": "https://jojowiki.com/Risotto_Nero_Osserva/fr",
+      "reason": "Translation page; same work"
+    },
+    {
+      "title": "Rohan au Louvre (Film)",
+      "source": "https://jojowiki.com/Rohan_au_Louvre_(Film)",
+      "reason": "Screen or audio adaptation; not literature"
+    },
+    {
+      "title": "Thus Spoke Kishibe Rohan (OVA)",
+      "source": "https://jojowiki.com/Thus_Spoke_Kishibe_Rohan_(OVA)",
+      "reason": "Screen or audio adaptation; not literature"
+    },
+    {
+      "title": "Thus Spoke Kishibe Rohan (TV Drama)",
+      "source": "https://jojowiki.com/Thus_Spoke_Kishibe_Rohan_(TV_Drama)",
+      "reason": "Screen or audio adaptation; not literature"
+    },
+    {
+      "title": "Thus Spoke Kishibe Rohan: Short Story Collection",
+      "source": "https://jojowiki.com/Thus_Spoke_Kishibe_Rohan:_Short_Story_Collection",
+      "reason": "Series or publication index; individual works are listed"
+    }
+  ]
+}
