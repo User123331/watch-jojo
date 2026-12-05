@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { BookMarked, Heart, ShieldCheck } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
@@ -18,6 +18,7 @@ import {
 import { Empty, SearchField, SourceLink, useTracker } from "./ui";
 
 export default function Characters() {
+  const opener = useRef<HTMLButtonElement | null>(null);
   const { progress, update } = useTracker();
   const [query, setQuery] = useState(""),
     [part, setPart] = useState("all"),
@@ -118,7 +119,13 @@ export default function Characters() {
       <div className="character-grid">
         {chars.slice(0, page * 36).map((c) => (
           <article className="character-card" key={c.id}>
-            <button className="character-main" onClick={() => setSelected(c)}>
+            <button
+              className="character-main"
+              onClick={(event) => {
+                opener.current = event.currentTarget;
+                setSelected(c);
+              }}
+            >
               <div
                 className={`character-monogram ${colorFor(Math.min(...c.parts))}`}
               >
@@ -181,7 +188,16 @@ export default function Characters() {
           if (!open) setSelected(null);
         }}
       >
-        <DialogContent className="character-dialog">
+        <DialogContent
+          className="character-dialog"
+          onCloseAutoFocus={(event) => {
+            event.preventDefault();
+            const target = opener.current?.isConnected
+              ? opener.current
+              : document.getElementById("main");
+            target?.focus({ preventScroll: true });
+          }}
+        >
           {selected && (
             <>
               <DialogHeader>

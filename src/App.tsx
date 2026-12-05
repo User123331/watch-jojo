@@ -143,8 +143,10 @@ export default function App() {
   const navigate = (next: View) => {
     setView(next);
     setNavigationVersion((n) => n + 1);
-    window.scrollTo(0, 0);
-    requestAnimationFrame(() => document.getElementById("main")?.focus());
+    requestAnimationFrame(() => {
+      document.getElementById("main")?.focus({ preventScroll: true });
+      window.scrollTo(0, 0);
+    });
   };
   return (
     <TrackerContext.Provider
