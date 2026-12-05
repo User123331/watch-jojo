@@ -74,13 +74,18 @@ export default function App() {
   );
   const [navigationVersion, setNavigationVersion] = useState(0);
   const revision = useRef(0);
+  const currentProgress = useRef(progress);
   const update = (f: (p: Progress) => Progress) => {
+    const next = f(currentProgress.current);
+    currentProgress.current = next;
     revision.current += 1;
-    setProgress(f);
+    setProgress(next);
     setDirty(true);
   };
   function mark(ids: string[], value: boolean, notify = false) {
-    const changed = ids.filter((id) => completed.has(id) !== value);
+    // A confirmation can retain this callback across a storage event.
+    const current = new Set(currentProgress.current.completed);
+    const changed = ids.filter((id) => current.has(id) !== value);
     if (!changed.length) {
       if (notify) toast.info("No progress needs to change.");
       return;
@@ -121,11 +126,11 @@ export default function App() {
       if (event.key !== STORAGE_KEY) return;
       try {
         revision.current += 1;
-        setProgress(
-          event.newValue
-            ? parseProgress(event.newValue).progress
-            : freshProgress(),
-        );
+        const incoming = event.newValue
+          ? parseProgress(event.newValue).progress
+          : freshProgress();
+        currentProgress.current = incoming;
+        setProgress(incoming);
         setDirty(false);
         toast.info("Progress updated from another tab.");
       } catch {
