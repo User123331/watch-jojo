@@ -10,7 +10,7 @@ import {
 } from "@/components/ui/dialog";
 import {
   catalogue,
-  characterNotes,
+  characterNote,
   colorFor,
   partName,
   type Character,
@@ -203,16 +203,18 @@ export default function Characters() {
                   .join("")}
               </div>
               <p>
-                {characterNotes[selected.name]?.[0] ??
+                {characterNote(selected, progress.spoilerPart)?.summary ??
                   `This entry appears in the source index for ${selected.parts
                     .filter((p) => p <= progress.spoilerPart)
                     .map((p) => partName(p))
                     .join(", ")}. Open the source for the full profile.`}
               </p>
-              {characterNotes[selected.name] && (
+              {characterNote(selected, progress.spoilerPart) && (
                 <div className="power-note">
                   <strong>Power / ability</strong>
-                  <span>{characterNotes[selected.name][1]}</span>
+                  <span>
+                    {characterNote(selected, progress.spoilerPart)?.ability}
+                  </span>
                 </div>
               )}
               <p className="muted small">

@@ -2,6 +2,7 @@ import http from "node:http";
 import { createReadStream } from "node:fs";
 import { stat } from "node:fs/promises";
 import { resolve, extname, sep } from "node:path";
+import { pipeline } from "node:stream";
 
 const root = resolve("dist");
 const types = {
@@ -41,7 +42,8 @@ http
         "X-Content-Type-Options": "nosniff",
         "Referrer-Policy": "strict-origin-when-cross-origin",
       });
-      createReadStream(file).pipe(res);
+      // Pipeline closes the file too if the client cancels the response.
+      pipeline(createReadStream(file), res, () => {});
     } catch {
       res.writeHead(400).end("Bad request");
     }

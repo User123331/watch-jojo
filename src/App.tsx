@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import {
   ArrowRight,
   BookOpen,
@@ -59,7 +59,7 @@ export default function App() {
       return {
         progress: freshProgress(),
         error:
-          "Saved progress could not be read. Changes can replace the old save. Export a backup first.",
+          "Saved progress could not be read. New marks will replace the old save.",
       };
     }
   });
@@ -73,21 +73,33 @@ export default function App() {
     [progress.completed],
   );
   const [navigationVersion, setNavigationVersion] = useState(0);
+  const revision = useRef(0);
   const update = (f: (p: Progress) => Progress) => {
+    revision.current += 1;
     setProgress(f);
     setDirty(true);
   };
   function mark(ids: string[], value: boolean, notify = false) {
-    const before = ids.filter((id) => completed.has(id));
+    const changed = ids.filter((id) => completed.has(id) !== value);
+    if (!changed.length) {
+      if (notify) toast.info("No progress needs to change.");
+      return;
+    }
     update((p) => markProgress(p, ids, value));
+    const actionRevision = revision.current;
     if (notify)
       toast.success(value ? "Progress marked complete." : "Progress cleared.", {
         action: {
           label: "Undo",
-          onClick: () =>
-            update((p) =>
-              markProgress(markProgress(p, ids, false), before, true),
-            ),
+          onClick: () => {
+            if (revision.current !== actionRevision) {
+              toast.info(
+                "Progress has changed. This undo is no longer available.",
+              );
+              return;
+            }
+            update((p) => markProgress(p, changed, !value));
+          },
         },
       });
   }
@@ -108,6 +120,7 @@ export default function App() {
     const sync = (event: StorageEvent) => {
       if (event.key !== STORAGE_KEY) return;
       try {
+        revision.current += 1;
         setProgress(
           event.newValue
             ? parseProgress(event.newValue).progress
@@ -228,14 +241,14 @@ export default function App() {
               </div>
             )}
             {view === "characters" ? (
-            <Characters key={navigationVersion} />
+              <Characters key={navigationVersion} />
             ) : view === "backup" ? (
               <Backup onNavigate={navigate} />
             ) : view === "sources" ? (
               <About />
             ) : (
               <Library
-              key={`${view}-${navigationVersion}`}
+                key={`${view}-${navigationVersion}`}
                 medium={view}
                 onSources={() => navigate("sources")}
               />

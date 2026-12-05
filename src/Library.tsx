@@ -73,6 +73,10 @@ export default function Library({
   useEffect(() => setPage(1), [query, part, status, kind]);
   const info = mediaCopy[medium];
   const groups = catalogue.groups.filter((g) => g.medium === medium);
+  const availableParts = catalogue.parts.filter((p) =>
+    groups.some((g) => g.part === p.number),
+  );
+  const showTitles = medium !== "anime" || progress.showTitles;
   const count = (g: Group) =>
     released(g).filter((u) => completed.has(u.id)).length;
   const clear = () => {
@@ -101,7 +105,7 @@ export default function Library({
   if (selected) {
     const units = selected.units.filter(
       (u) =>
-        (progress.showTitles ? `${u.label} ${u.title}` : u.label)
+        (showTitles ? `${u.label} ${u.title}` : u.label)
           .toLowerCase()
           .includes(query.toLowerCase()) &&
         (status === "all" ||
@@ -168,15 +172,17 @@ export default function Library({
             <option value="new">Not {info.verb}</option>
             <option value="done">{info.verb}</option>
           </select>
-          <label className="inline-check">
-            <Checkbox
-              checked={progress.showTitles}
-              onCheckedChange={(checked) =>
-                update((p) => ({ ...p, showTitles: checked === true }))
-              }
-            />
-            Show titles (spoilers)
-          </label>
+          {medium === "anime" && (
+            <label className="inline-check">
+              <Checkbox
+                checked={progress.showTitles}
+                onCheckedChange={(checked) =>
+                  update((p) => ({ ...p, showTitles: checked === true }))
+                }
+              />
+              Show episode titles (spoilers)
+            </label>
+          )}
         </div>
         <div className="episode-list">
           {units.slice(0, page * 60).map((u) => (
@@ -195,7 +201,7 @@ export default function Library({
                 <span className="episode-number">{u.label}</span>
                 <strong>
                   {u.released
-                    ? progress.showTitles
+                    ? showTitles
                       ? u.title
                       : "Title hidden"
                     : "Not released"}
@@ -334,18 +340,23 @@ export default function Library({
         />
         <div className="filters">
           <ListFilter size={16} />
-          <select
-            aria-label="Filter by part"
-            value={part}
-            onChange={(e) => setPart(e.target.value)}
-          >
-            <option value="all">All parts</option>
-            {catalogue.parts.map((p) => (
-              <option key={p.number} value={p.number}>
-                Part {p.number}
-              </option>
-            ))}
-          </select>
+          {availableParts.length > 0 && (
+            <select
+              aria-label="Filter by part"
+              value={part}
+              onChange={(e) => setPart(e.target.value)}
+            >
+              <option value="all">All parts</option>
+              {groups.some((g) => g.part === 0) && (
+                <option value="0">Across parts</option>
+              )}
+              {availableParts.map((p) => (
+                <option key={p.number} value={p.number}>
+                  Part {p.number}
+                </option>
+              ))}
+            </select>
+          )}
           <select
             aria-label="Filter by progress"
             value={status}

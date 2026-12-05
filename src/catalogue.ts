@@ -48,80 +48,106 @@ export const partName = (part: number) =>
   catalogue.parts.find((p) => p.number === part)?.title ?? "Across the series";
 export const colorFor = (part: number) =>
   catalogue.parts.find((p) => p.number === part)?.color ?? "purple";
-export const characterNotes: Record<string, [string, string]> = {
-  "Jonathan Joestar": [
+// Canonical source slugs distinguish namesakes in different story worlds.
+const characterNotes: Record<string, [number, string, string]> = {
+  Jonathan_Joestar: [
+    1,
     "Jonathan is the first JoJo. He lives in England and learns the Ripple from Will Anthonio Zeppeli.",
     "Ripple (Hamon)",
   ],
-  "Joseph Joestar": [
+  Joseph_Joestar: [
+    2,
     "Joseph leads Battle Tendency. He uses quick plans and the Ripple.",
     "Ripple (Hamon)",
   ],
-  "Jotaro Kujo": [
+  Jotaro_Kujo: [
+    3,
     "Jotaro leads Stardust Crusaders. He travels with Joseph and their allies.",
     "Star Platinum",
   ],
-  "Giorno Giovanna": [
+  Giorno_Giovanna: [
+    5,
     "Giorno leads Golden Wind. His story takes place in Italy.",
     "Gold Experience",
   ],
-  "Jolyne Cujoh": [
+  Jolyne_Cujoh: [
+    6,
     "Jolyne leads Stone Ocean. Her story starts in a prison in Florida.",
     "Stone Free",
   ],
-  "Johnny Joestar": [
+  Johnny_Joestar: [
+    7,
     "Johnny enters a horse race across the United States in Steel Ball Run.",
     "Tusk",
   ],
-  "Jodio Joestar": [
+  Jodio_Joestar: [
+    9,
     "Jodio leads The JOJOLands. He lives in Hawaii.",
     "November Rain",
   ],
-  "Robert E. O. Speedwagon": [
+  "Robert_E._O._Speedwagon": [
+    1,
     "Speedwagon meets Jonathan in London. He becomes an ally of the Joestar family.",
-    "No Stand in Phantom Blood",
+    "Companion and guide",
   ],
-  "Will Anthonio Zeppeli": [
+  Will_Anthonio_Zeppeli: [
+    1,
     "Zeppeli teaches Jonathan how to use the Ripple.",
     "Ripple (Hamon)",
   ],
-  "Caesar Anthonio Zeppeli": [
+  Caesar_Anthonio_Zeppeli: [
+    2,
     "Caesar trains with Joseph in Battle Tendency.",
     "Ripple (Hamon)",
   ],
-  "Noriaki Kakyoin": [
+  Noriaki_Kakyoin: [
+    3,
     "Kakyoin travels with Jotaro in Stardust Crusaders.",
     "Hierophant Green",
   ],
-  "Jean Pierre Polnareff": [
+  Jean_Pierre_Polnareff: [
+    3,
     "Polnareff is a French Stand user. He joins the group in Stardust Crusaders.",
     "Silver Chariot",
   ],
-  "Koichi Hirose": [
+  Koichi_Hirose: [
+    4,
     "Koichi is a student in Morioh. He is a friend of Josuke.",
     "Echoes",
   ],
-  "Okuyasu Nijimura": [
+  Okuyasu_Nijimura: [
+    4,
     "Okuyasu is a student in Morioh. He becomes a friend of Josuke.",
     "The Hand",
   ],
-  "Rohan Kishibe": [
+  Rohan_Kishibe: [
+    4,
     "Rohan is a manga artist from Diamond is Unbreakable. He also leads Thus Spoke Kishibe Rohan.",
     "Heaven’s Door",
   ],
-  "Bruno Bucciarati": [
+  Bruno_Bucciarati: [
+    5,
     "Bucciarati leads a team in Golden Wind.",
     "Sticky Fingers",
   ],
-  "Guido Mista": ["Mista is a member of Bucciarati’s team.", "Sex Pistols"],
-  "Ermes Costello": ["Ermes is an ally of Jolyne in Stone Ocean.", "Kiss"],
-  "Gyro Zeppeli": [
+  Guido_Mista: [5, "Mista is a member of Bucciarati’s team.", "Sex Pistols"],
+  Ermes_Costello: [6, "Ermes is an ally of Jolyne in Stone Ocean.", "Kiss"],
+  Gyro_Zeppeli: [
+    7,
     "Gyro enters the Steel Ball Run race. He uses steel balls and the Spin.",
     "Spin",
   ],
-  "Yasuho Hirose": ["Yasuho is a key ally in JoJolion.", "Paisley Park"],
-  "Dragona Joestar": [
+  Yasuho_Hirose: [8, "Yasuho is a key ally in JoJolion.", "Paisley Park"],
+  Dragona_Joestar: [
+    9,
     "Dragona is Jodio’s older sibling in The JOJOLands.",
     "Smooth Operators",
   ],
 };
+export function characterNote(character: Character, spoilerPart: number) {
+  const slug = decodeURIComponent(new URL(character.source).pathname.slice(1));
+  const note = characterNotes[slug];
+  return note && note[0] <= spoilerPart
+    ? { summary: note[1], ability: note[2] }
+    : undefined;
+}

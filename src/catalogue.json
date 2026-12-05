@@ -1689,7 +1689,7 @@
       "kind": "OVA",
       "part": 3,
       "source": "https://jojowiki.com/JoJo%27s_Bizarre_Adventure_(OVA)",
-      "note": "OVA means original video animation. Listed in story order; release order can differ.",
+      "note": "OVA means original video animation. Episode numbers follow the source; release order can differ.",
       "units": [
         {
           "id": "anime-ova-14a0a2ec3c2c",
@@ -1791,14 +1791,14 @@
       "kind": "OVA",
       "part": 4,
       "source": "https://jojowiki.com/Thus_Spoke_Kishibe_Rohan_(OVA)",
-      "note": "OVA means original video animation. Listed in story order; release order can differ.",
+      "note": "OVA means original video animation. Episode numbers follow the source; release order can differ.",
       "units": [
         {
           "id": "anime-rohan-56419bb4e29c",
           "title": "Millionaire Village",
           "source": "https://jojowiki.com/TSKR_Episode_5_(OVA)",
           "released": true,
-          "label": "Episode 1"
+          "label": "Episode 5"
         },
         {
           "id": "anime-rohan-af92e7b7cfd5",
@@ -1812,14 +1812,14 @@
           "title": "The Run",
           "source": "https://jojowiki.com/TSKR_Episode_9_(OVA)",
           "released": true,
-          "label": "Episode 3"
+          "label": "Episode 9"
         },
         {
           "id": "anime-rohan-c0c3de3bbfbb",
           "title": "At a Confessional",
           "source": "https://jojowiki.com/TSKR_Episode_16_(OVA)",
           "released": true,
-          "label": "Episode 4"
+          "label": "Episode 16"
         }
       ]
     },
@@ -10792,77 +10792,77 @@
           "title": "At a Confessional",
           "source": "https://jojowiki.com/TSKR_Episode_16",
           "released": true,
-          "label": "Story"
+          "label": "Story 1"
         },
         {
           "id": "rohan-story-84c3ce9133a0",
           "title": "Mutsu-kabe Hill",
           "source": "https://jojowiki.com/TSKR_Episode_2",
           "released": true,
-          "label": "Story"
+          "label": "Story 2"
         },
         {
           "id": "rohan-story-b4802bcc28f6",
           "title": "Millionaire Village",
           "source": "https://jojowiki.com/TSKR_Episode_5",
           "released": true,
-          "label": "Story"
+          "label": "Story 3"
         },
         {
           "id": "rohan-story-2d01cccff038",
           "title": "Poaching Seashore",
           "source": "https://jojowiki.com/TSKR_Episode_6",
           "released": true,
-          "label": "Story"
+          "label": "Story 4"
         },
         {
           "id": "rohan-story-6a93e189a7e6",
           "title": "The Harvest Moon",
           "source": "https://jojowiki.com/TSKR_Episode_4",
           "released": true,
-          "label": "Story"
+          "label": "Story 5"
         },
         {
           "id": "rohan-story-51177b5bc13b",
           "title": "A Rainy Monday",
           "source": "https://jojowiki.com/TSKR_Episode_7",
           "released": true,
-          "label": "Story"
+          "label": "Story 6"
         },
         {
           "id": "rohan-story-eead464f72a8",
           "title": "Deoxyribonucleic Acid",
           "source": "https://jojowiki.com/TSKR_Episode_8",
           "released": true,
-          "label": "Story"
+          "label": "Story 7"
         },
         {
           "id": "rohan-story-cf37717f7c19",
           "title": "The Run",
           "source": "https://jojowiki.com/TSKR_Episode_9",
           "released": true,
-          "label": "Story"
+          "label": "Story 8"
         },
         {
           "id": "rohan-story-cdbfc4f9ba6e",
           "title": "Hot Summer Martha",
           "source": "https://jojowiki.com/TSKR_Episode_10",
           "released": true,
-          "label": "Story"
+          "label": "Story 9"
         },
         {
           "id": "rohan-story-dd6e42e5f49d",
           "title": "Dripping",
           "source": "https://jojowiki.com/TSKR_Episode_11",
           "released": true,
-          "label": "Story"
+          "label": "Story 10"
         },
         {
           "id": "rohan-story-aac8132d7729",
           "title": "Bruschetta",
           "source": "https://jojowiki.com/TSKR_Episode_12",
           "released": true,
-          "label": "Story"
+          "label": "Story 11"
         }
       ]
     },
@@ -11309,12 +11309,6 @@
       "parts": [1]
     },
     {
-      "id": "character-21901dbebb87",
-      "name": "Minor",
-      "source": "https://jojowiki.com/Minor_Characters",
-      "parts": [1, 2, 3, 4, 5, 6, 7, 8, 9]
-    },
-    {
       "id": "character-2f496beb6fe5",
       "name": "Maiden",
       "source": "https://jojowiki.com/Maiden",
@@ -11534,12 +11528,6 @@
       "id": "character-d72acbfbe639",
       "name": "Matthew Lindsay",
       "source": "https://jojowiki.com/Matthew_Lindsay",
-      "parts": [1]
-    },
-    {
-      "id": "character-713bf54b77ef",
-      "name": "Anime",
-      "source": "https://jojowiki.com/JoJo%27s_Bizarre_Adventure_(Season)",
       "parts": [1]
     },
     {
@@ -12353,12 +12341,6 @@
       "parts": [3]
     },
     {
-      "id": "character-221774c1a76e",
-      "name": "Anime",
-      "source": "https://jojowiki.com/Stardust_Crusaders_(Anime)",
-      "parts": [3]
-    },
-    {
       "id": "character-f750e61d0992",
       "name": "Hong Kong Waitress",
       "source": "https://jojowiki.com/Hong_Kong_Waitress",
@@ -12404,12 +12386,6 @@
       "id": "character-d9d6653d6ce7",
       "name": "SPW Jet Pilots",
       "source": "https://jojowiki.com/SPW_Jet_Pilots",
-      "parts": [3]
-    },
-    {
-      "id": "character-422eea1681f1",
-      "name": "OVA",
-      "source": "https://jojowiki.com/JoJo%27s_Bizarre_Adventure_(OVA)",
       "parts": [3]
     },
     {
@@ -13241,12 +13217,6 @@
       "parts": [4]
     },
     {
-      "id": "character-9a9855aa6b4c",
-      "name": "Anime",
-      "source": "https://jojowiki.com/Diamond_is_Unbreakable_(Anime)",
-      "parts": [4]
-    },
-    {
       "id": "character-1a48f1e71b7e",
       "name": "Jotaro's Driver",
       "source": "https://jojowiki.com/Jotaro%27s_Driver",
@@ -13256,12 +13226,6 @@
       "id": "character-6a1fd15d9116",
       "name": "Yamashita",
       "source": "https://jojowiki.com/Yamashita",
-      "parts": [4]
-    },
-    {
-      "id": "character-d712a734ac8b",
-      "name": "Film",
-      "source": "https://jojowiki.com/Diamond_is_Unbreakable_(Film)",
       "parts": [4]
     },
     {
@@ -13643,24 +13607,6 @@
       "parts": [4]
     },
     {
-      "id": "character-f9fee8963faa",
-      "name": "_Kento Yamazaki_",
-      "source": "https://jojowiki.com/Kento_Yamazaki",
-      "parts": [4]
-    },
-    {
-      "id": "character-7e8d56a03e15",
-      "name": "_Mackenyu_",
-      "source": "https://jojowiki.com/Mackenyu",
-      "parts": [4]
-    },
-    {
-      "id": "character-3d5fb1a2546d",
-      "name": "_Nana Komatsu_",
-      "source": "https://jojowiki.com/Nana_Komatsu",
-      "parts": [4]
-    },
-    {
       "id": "character-614f48184e2f",
       "name": "Giorno Giovanna",
       "source": "https://jojowiki.com/Giorno_Giovanna",
@@ -13886,12 +13832,6 @@
       "id": "character-e6ca14d7c112",
       "name": "Female Tourists",
       "source": "https://jojowiki.com/Female_Tourists",
-      "parts": [5]
-    },
-    {
-      "id": "character-05db6c79d348",
-      "name": "Anime",
-      "source": "https://jojowiki.com/Golden_Wind_(Anime)",
       "parts": [5]
     },
     {
@@ -14708,12 +14648,6 @@
       "id": "character-294c23646d4f",
       "name": "Ermes and Gloria's Mother",
       "source": "https://jojowiki.com/Ermes_and_Gloria%27s_Mother",
-      "parts": [6]
-    },
-    {
-      "id": "character-f6406f526708",
-      "name": "Anime",
-      "source": "https://jojowiki.com/Stone_Ocean_(Anime)",
       "parts": [6]
     },
     {
