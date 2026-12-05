@@ -1,6 +1,11 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { catalogue, released, releasedIds } from "../src/catalogue";
+import {
+  catalogue,
+  characterNote,
+  released,
+  releasedIds,
+} from "../src/catalogue";
 import coverage from "../docs/source-coverage.json";
 
 test("stable IDs are unique, with valid sources and trackable units", () => {
@@ -72,6 +77,39 @@ test("the character index covers all nine parts without wiki navigation entries"
   for (const c of catalogue.characters) {
     assert.ok(c.parts.length > 0);
     assert.ok(c.parts.every((p) => p >= 1 && p <= 9));
-    assert.doesNotMatch(c.source, /Template:|File:|Category:/);
+    assert.doesNotMatch(
+      c.source,
+      /Template:|File:|Category:|Minor_Characters|\(Anime\)|\(Season\)|\(OVA\)|\(Film\)/,
+    );
+    assert.doesNotMatch(c.name, /^(?:Anime|Minor|OVA|Film)$/);
+  }
+});
+test("Rohan episodes retain source numbers and stories have distinct labels", () => {
+  assert.deepEqual(
+    catalogue.groups
+      .find((g) => g.id === "anime-rohan")!
+      .units.map((u) => u.label),
+    ["Episode 5", "Episode 2", "Episode 9", "Episode 16"],
+  );
+  const stories = catalogue.groups.find(
+    (g) => g.title === "Thus Spoke Kishibe Rohan" && g.medium === "manga",
+  )!.units;
+  assert.equal(new Set(stories.map((u) => u.label)).size, stories.length);
+});
+test("character notes respect part limits and do not cross between namesakes", () => {
+  const jotaro = catalogue.characters.find((c) =>
+    c.source.endsWith("/Jotaro_Kujo"),
+  )!;
+  assert.equal(characterNote(jotaro, 2), undefined);
+  assert.equal(characterNote(jotaro, 3)?.ability, "Star Platinum");
+  for (const slug of [
+    "Joseph_Joestar_(JoJolion)",
+    "Rohan_Kishibe_(The_JOJOLands)",
+  ]) {
+    const character = catalogue.characters.find((c) =>
+      c.source.endsWith("/" + slug),
+    )!;
+    assert.ok(character);
+    assert.equal(characterNote(character, 9), undefined);
   }
 });

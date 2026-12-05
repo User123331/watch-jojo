@@ -50,7 +50,7 @@ for title,url,label in episode_links:
 groups.append(dict(id='anime-recaps',title='Golden Wind recaps',medium='anime',kind='Special',part=5,source='https://jojowiki.com/List_of_Episodes',note='Three recap episodes. These are separate from the 39 main episodes.',units=recaps))
 for f,gid,title,part in [('ova','anime-ova','Stardust Crusaders — OVA',3),('rohan-ova','anime-rohan','Thus Spoke Kishibe Rohan — OVA',4)]:
     links=re.findall(r'\*\*\[([^\]]+)\]\((https://jojowiki.com/(?:TSKR_)?Episode_[^ ]+) "',read(f))
-    groups.append(dict(id=gid,title=title,medium='anime',kind='OVA',part=part,source='https://jojowiki.com/'+('JoJo%27s_Bizarre_Adventure_(OVA)' if f=='ova' else 'Thus_Spoke_Kishibe_Rohan_(OVA)'),note='OVA means original video animation. Listed in story order; release order can differ.',units=[item(stable(gid,u),t,u,label=f'Episode {i+1}') for i,(t,u) in enumerate(dict.fromkeys(links))]))
+    groups.append(dict(id=gid,title=title,medium='anime',kind='OVA',part=part,source='https://jojowiki.com/'+('JoJo%27s_Bizarre_Adventure_(OVA)' if f=='ova' else 'Thus_Spoke_Kishibe_Rohan_(OVA)'),note='OVA means original video animation. Episode numbers follow the source; release order can differ.',units=[item(stable(gid,u),t,u,label='Episode '+re.search(r'Episode_(\d+)',u).group(1)) for t,u in dict.fromkeys(links)]))
 start=1
 for i,p in enumerate(parts):
     units=[]
@@ -95,7 +95,7 @@ for slug,entry in sorted(entries.items(),key=lambda x:x[1]['title'].casefold()):
     note='Track this work as one item. Editions and translations share this entry.'
     if kind=='Story collection':note='Collection volume. Its stories also have separate entries. This is not a count of unique stories.'
     if slug=='Thus_Spoke_Kishibe_Rohan':
-        units=[item(stable('rohan-story',u),t.rstrip('_'),u,label='Story') for t,u in stories]
+        units=[item(stable('rohan-story',u),t.rstrip('_'),u,label=f'Story {i+1}') for i,(t,u) in enumerate(stories)]
         note='11 named stories, published in 14 instalments. Rohan au Louvre and the Gucci story have separate entries.'
     if entry['related']:note='Related Araki work. This is not part of the JoJo story.'
     groups.append(dict(**entry,medium=medium,note=note,units=units))
@@ -110,7 +110,8 @@ for p in range(1,10):
     # Named roster before the musical section and wiki category/navigation.
     s=s.split('## Musical')[0].split('## Subcategories')[0]
     s=s[s.find('**Characters'):]
-    for name,url in re.findall(r'^\[([^!\[\]\n][^\]\n]*)\]\((https://jojowiki.com/[^ ]+) "',s,re.M):
+    # A roster name follows its avatar row; ordinary navigation links do not.
+    for name,url in re.findall(r'^\[!\[[^\n]*\n\n\[([^!\[\]\n][^\]\n]*)\]\((https://jojowiki.com/[^ ]+) "',s,re.M):
         if not name or any(v in url for v in ['Category:','File:','Template:','#','index.php']):continue
         slug=key(url)
         if slug not in characters:characters[slug]=dict(id=stable('character',slug),name=name,source=url,parts=[])

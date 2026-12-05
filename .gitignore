@@ -5,3 +5,4 @@ dist/
 .env.*
 .firecrawl/
 .DS_Store
+.vite/

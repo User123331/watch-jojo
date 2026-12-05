@@ -1244,10 +1244,10 @@ footer a {
   }
   .sidebar nav {
     display: flex;
+    flex-wrap: wrap;
     gap: 4px;
     margin: 18px -8px 0;
-    overflow-x: auto;
-    scrollbar-width: none;
+    overflow: visible;
   }
   .sidebar nav button {
     white-space: nowrap;
