@@ -158,7 +158,11 @@ export default function Library({
         <div className="toolbar detail-toolbar">
           <SearchField
             label={
-              medium === "anime" ? "Find an episode" : "Find a chapter or story"
+              medium === "anime"
+                ? "Find an episode"
+                : medium === "films"
+                  ? "Find a film"
+                  : "Find a chapter or story"
             }
             value={query}
             onChange={setQuery}
